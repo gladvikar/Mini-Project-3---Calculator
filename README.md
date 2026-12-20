@@ -2,11 +2,15 @@
 
 # Simple Calculator
 
-A simple Python command-line calculator that performs basic and intermediate arithmetic operations with input validation and calculation history.
+A simple Python command-line calculator that takes two integer numbers from the user and performs basic arithmetic operations or calculates their average.
 
 ## Project Description
 
-This program provides an interactive menu in the terminal where users can choose an operation, enter two numbers, and instantly view the result.
+This program is built in **3 simple steps**:
+
+1. Create functions for each operation (`add`, `sub`, `multiply`, `divide`, `avg`)
+2. Take the operation choice and two numbers as input from the user
+3. Print the calculated result
 
 Supported operations:
 
@@ -14,15 +18,14 @@ Supported operations:
 - ➖ **Subtraction** (`-`)
 - ✖️ **Multiplication** (`*`)
 - ➗ **Division** (`/`)
-- 🔢 **Modulus** (`%`)
-- ⬆️ **Power** (`^`)
+- 📊 **Average** (`(num1 + num2) / 2`)
 
 ## Features
 
-- Interactive command-line menu loop
-- Clean number formatting (e.g., `8` instead of `8.0`)
-- Error handling for invalid input, division/modulus by zero, and overflow
-- Session calculation history viewer
+- Simple menu-driven command-line interface
+- Separate function for each calculation
+- Supports both equation-style output (e.g. `10 + 20 = 30`) and descriptive output (e.g. `sum of two numbers is 30`)
+- Displays an invalid operation message for choices outside `1–5`
 
 ## How to Run
 
@@ -37,28 +40,22 @@ python main.py
 ## Example Usage
 
 ```text
-=== Python Calculator ===
-1. Addition (+)
-2. Subtraction (-)
-3. Multiplication (*)
-4. Division (/)
-5. Modulus (%)
-6. Power (^)
-7. View History
-8. Exit
+Please select a operation:
+ 1. Addition
+2. Substraction
+3. Multiplication
+4. Division
+5. Average
 
-Select an option (1-8): 1
-
--- Addition --
-Enter the first number: 12
-Enter the second number: 8
-Result: 12 + 8 = 20
+Select a operation from 1,2,3,4,5: 1
+Enter first number: 12
+Enter second number: 8
+12 + 8 =  20
 ```
 
 ## Concepts Used
 
-- Functions and dictionaries
-- Loops (`while`) and conditionals (`if/elif/else`)
-- Exception handling (`try/except`)
-- Lists (for storing history)
-- User input and string formatting
+- Functions (`def`)
+- User input (`input()`) and integer type conversion (`int()`)
+- Conditional statements (`if / elif / else`)
+- Printing output with `print()`
